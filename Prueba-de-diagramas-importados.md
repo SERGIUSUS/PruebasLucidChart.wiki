@@ -1,0 +1,1 @@
+Increíble me ha dejado importar un diagrama a lucidchart, y al menos insertarle un link a esta página sin tener que hacerme premium!!!!
