@@ -1,0 +1,1 @@
+Hola muy buenas [Objeto X](https://lucid.app/lucidchart/c8a964f9-6040-4e66-b69a-fe176784e16b/edit?beaconFlowId=5C9D0E40902695CE&page=eZPQ4pa-MzzE#?folder_id=home&browser=icon) tiene la funcion de hacer tal.
