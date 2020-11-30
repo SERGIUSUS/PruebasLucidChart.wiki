@@ -14,3 +14,21 @@ Los tres botones de esta pantalla serán rectangulares con los bordes redondeado
 
 - El fondo del menú (ART_02_Ambiental_Inicio_Background) no deberá resaltar demasiado, para poder distinguir correctamente los botones del mismo.
 
+# Arte_Tutorial_Personajes
+
+## Avatar 
+
+## Personaje Productor Renina 
+
+# Arte_Tutorial_Escenográfico
+
+## Assets 
+
+## Ambiental
+
+# Arte_Tutorial_UI
+
+
+
+
+
