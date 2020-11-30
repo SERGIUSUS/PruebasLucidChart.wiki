@@ -2,7 +2,7 @@ A continuación se pondrán las diferentes entradas para las partes de Arte
 
 # UI
 
-## Inicio
+## [Inicio](https://github.com/SERGIUSUS/PruebasLucidChart/wiki/UI-Inicio-Arte)
 
 ## Tutorial
 
