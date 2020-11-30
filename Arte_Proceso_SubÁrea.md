@@ -18,7 +18,7 @@ Los tres botones de esta pantalla serán rectangulares con los bordes redondeado
 
 ## [Avatar](https://github.com/SERGIUSUS/PruebasLucidChart/wiki/Mec%C3%A1nicas#avatar)
 
-Descripción pertinente con los estados que se den en el tutorial, estado1 y estado2, y que estos nos redirijan al dibujo del avatar 
+Descripción pertinente con los estados que se den en el tutorial, [estado1](https://github.com/SERGIUSUS/PruebasLucidChart/wiki/Mec%C3%A1nicas#avatar) y estado2, y que estos nos redirijan al dibujo del avatar 
 
 ## Personaje Productor Renina 
 
