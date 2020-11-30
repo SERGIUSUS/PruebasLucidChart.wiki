@@ -4,6 +4,6 @@
 
 ## Presión del sistema
 
-- Avatar
+### Avatar
 
 # Combate
