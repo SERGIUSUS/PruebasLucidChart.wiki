@@ -11,6 +11,9 @@ Los tres botones de esta pantalla serán rectangulares con los bordes redondeado
  - El botón de "Audio Bar" (ART_03_Settings_Botón_01) será una barra con un círculo que se desplazará de izquierda a derecha dentro de los límites de la misma, que permitirán aumentar o disminuir el volumen.
 - El botón de "Close Settings" (ART_03_Settings_Botón_02) será un botón circular con una cruz inscrita, que al pulsarla cerrará los ajustes.
 
+# Arte_Tutorial_UI
+
+
 
 
 
