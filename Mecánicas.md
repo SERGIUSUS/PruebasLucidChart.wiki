@@ -6,4 +6,6 @@
 
 ### Avatar
 
+Estado1
+
 # Combate
